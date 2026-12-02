@@ -1,0 +1,6 @@
+{
+  "name": "Shree Maa Bhadrakali Devotional Jagran Mandali",
+  "description": "High-converting devotional website for booking Jagran, Mata Ki Chowki, and Bhajan Sandhya with complete sound setup, artists, and divine Darbar decoration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,281 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-devanagari: "Rozha One", serif;
+
+  --color-saffron-50: #fff9f0;
+  --color-saffron-100: #ffeed3;
+  --color-saffron-200: #ffd8a3;
+  --color-saffron-300: #ffbe6d;
+  --color-saffron-400: #ff9933;
+  --color-saffron-500: #f27e00;
+  --color-saffron-600: #d66400;
+  --color-saffron-700: #ab4802;
+  --color-saffron-800: #88390b;
+  --color-saffron-900: #6e300d;
+
+  --color-crimson-50: #fdf2f2;
+  --color-crimson-100: #fce4e4;
+  --color-crimson-200: #f9cece;
+  --color-crimson-500: #990000;
+  --color-crimson-600: #800000;
+  --color-crimson-700: #660000;
+  --color-crimson-800: #4d0000;
+  --color-crimson-900: #330000;
+  --color-crimson-950: #1f0000;
+
+  --color-marigold-400: #ffe033;
+  --color-marigold-500: #ffd700;
+  --color-marigold-600: #e0b800;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: #0c0807;
+  color: #f7ede2;
+  overflow-x: hidden;
+}
+
+/* Devotional glow and gold gradient utilities */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #ffd700 0%, #ffbe6d 50%, #f6c85f 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-saffron-gradient {
+  background: linear-gradient(135deg, #ffbe6d 0%, #ff9933 60%, #e06000 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gold-shimmer {
+  background: linear-gradient(90deg, #ff9933, #ffd700, #ff9933);
+}
+
+.darbar-border {
+  border-image: linear-gradient(to right, #ffd700 0%, #ff9933 50%, #ffd700 100%) 1;
+}
+
+/* Subtle Diya flame pulse */
+@keyframes flameFlicker {
+  0%, 100% {
+    transform: scale(1) translateY(0);
+    opacity: 0.95;
+    filter: drop-shadow(0 0 8px rgba(255, 153, 51, 0.8));
+  }
+  50% {
+    transform: scale(1.08) translateY(-1px);
+    opacity: 1;
+    filter: drop-shadow(0 0 14px rgba(255, 215, 0, 0.95));
+  }
+}
+
+.animate-diya {
+  animation: flameFlicker 2.5s infinite ease-in-out;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #140d0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #5a2608;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff9933;
+}
+
+/* ==========================================================================
+   Divine White (Light Theme) Overrides - Sacred Ivory, Chandan & Deep Saffron
+   ========================================================================== */
+
+[data-theme="light"] body {
+  background-color: #faf7f2;
+  color: #2b211b;
+}
+
+[data-theme="light"] .min-h-screen.bg-\[\#0c0807\] {
+  background-color: #faf7f2 !important;
+  color: #2b211b !important;
+}
+
+/* Sections */
+[data-theme="light"] section#about,
+[data-theme="light"] section#services,
+[data-theme="light"] section#process,
+[data-theme="light"] section#amenities,
+[data-theme="light"] section#gallery,
+[data-theme="light"] section#upcoming,
+[data-theme="light"] section#reviews {
+  background-color: #faf7f2 !important;
+  border-color: rgba(217, 119, 6, 0.18) !important;
+}
+
+/* Cards & containers in Divine White */
+[data-theme="light"] .bg-\[\#160d09\],
+[data-theme="light"] .bg-\[\#140b07\],
+[data-theme="light"] .bg-\[\#160b07\],
+[data-theme="light"] .bg-\[\#140c08\],
+[data-theme="light"] .bg-\[\#1a0e09\],
+[data-theme="light"] .bg-\[\#1c0e08\],
+[data-theme="light"] .bg-\[\#1e0f09\],
+[data-theme="light"] .bg-\[\#0f0907\],
+[data-theme="light"] .bg-\[\#180e0a\],
+[data-theme="light"] .bg-\[\#120805\],
+[data-theme="light"] .bg-\[\#1f0e08\],
+[data-theme="light"] .bg-\[\#190e09\],
+[data-theme="light"] .bg-\[\#180d09\] {
+  background-color: #ffffff !important;
+  border-color: rgba(217, 119, 6, 0.22) !important;
+  box-shadow: 0 4px 20px -2px rgba(180, 83, 9, 0.08) !important;
+}
+
+/* Headers & text contrast in Divine White */
+[data-theme="light"] .text-white {
+  color: #1c120c !important;
+}
+
+[data-theme="light"] .text-stone-200,
+[data-theme="light"] .text-stone-300 {
+  color: #4a3e36 !important;
+}
+
+[data-theme="light"] .text-stone-400 {
+  color: #6a5a51 !important;
+}
+
+[data-theme="light"] .text-stone-500 {
+  color: #8c796f !important;
+}
+
+[data-theme="light"] .text-amber-100 {
+  color: #2b1f18 !important;
+}
+
+[data-theme="light"] .text-amber-200 {
+  color: #854d0e !important;
+}
+
+[data-theme="light"] .text-amber-300 {
+  color: #9a3412 !important;
+}
+
+[data-theme="light"] .text-amber-400 {
+  color: #b45309 !important;
+}
+
+/* Navbar in light mode */
+[data-theme="light"] header {
+  background-color: rgba(255, 252, 247, 0.96) !important;
+  border-bottom: 1px solid rgba(217, 119, 6, 0.2) !important;
+  box-shadow: 0 4px 20px -2px rgba(180, 83, 9, 0.06) !important;
+}
+
+[data-theme="light"] header .text-amber-100\/80 {
+  color: #4a3e36 !important;
+}
+
+[data-theme="light"] header .text-amber-100\/80:hover {
+  color: #b45309 !important;
+}
+
+/* Gradients in light mode */
+[data-theme="light"] .text-gold-gradient {
+  background: linear-gradient(135deg, #b45309 0%, #d97706 50%, #92400e 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+[data-theme="light"] .text-saffron-gradient {
+  background: linear-gradient(135deg, #b45309 0%, #ea580c 60%, #991b1b 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+/* Badges and pills */
+[data-theme="light"] .bg-black\/60,
+[data-theme="light"] .bg-black\/40 {
+  background-color: #f7efe4 !important;
+  border-color: rgba(217, 119, 6, 0.3) !important;
+}
+
+[data-theme="light"] .bg-stone-900,
+[data-theme="light"] .bg-stone-900\/70,
+[data-theme="light"] .bg-stone-900\/80,
+[data-theme="light"] .bg-stone-900\/60 {
+  background-color: #f9f4ec !important;
+  border-color: rgba(217, 119, 6, 0.2) !important;
+}
+
+/* Footer in Divine White */
+[data-theme="light"] footer#contact {
+  background-color: #f5ede1 !important;
+  border-top: 1px solid rgba(217, 119, 6, 0.25) !important;
+  color: #4a3e36 !important;
+}
+
+[data-theme="light"] footer .bg-\[\#140804\] {
+  background-color: #ede2d2 !important;
+  border-color: rgba(217, 119, 6, 0.25) !important;
+}
+
+[data-theme="light"] footer .text-amber-200 {
+  color: #854d0e !important;
+}
+
+/* Light mode scrollbar */
+[data-theme="light"] ::-webkit-scrollbar-track {
+  background: #f7f1e6 !important;
+}
+[data-theme="light"] ::-webkit-scrollbar-thumb {
+  background: #d97706 !important;
+}
+
+/* Event Countdown Timer in Divine White */
+[data-theme="light"] .bg-\[\#130906\]\/90,
+[data-theme="light"] .bg-\[\#150b07\] {
+  background-color: #fcf8f2 !important;
+  border-color: rgba(217, 119, 6, 0.3) !important;
+}
+[data-theme="light"] .from-\[\#2a130b\] {
+  --tw-gradient-from: #fffaf2 !important;
+}
+[data-theme="light"] .to-\[\#170a05\] {
+  --tw-gradient-to: #f9eedc !important;
+}
+[data-theme="light"] .from-\[\#3d150b\] {
+  --tw-gradient-from: #fff4e2 !important;
+}
+[data-theme="light"] .to-\[\#1d0a05\] {
+  --tw-gradient-to: #f6e6cd !important;
+}
+
+/* Background Image Section Overlays */
+.section-bg-dark-overlay {
+  display: block;
+}
+
+[data-theme="light"] .section-bg-dark-overlay {
+  display: none !important;
+}
+
+.section-bg-light-overlay {
+  display: none;
+}
+
+[data-theme="light"] .section-bg-light-overlay {
+  display: block !important;
+}
+
+
